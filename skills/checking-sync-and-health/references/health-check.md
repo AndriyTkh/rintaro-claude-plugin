@@ -5,7 +5,7 @@ The prompt `health_check` holds the same steps for clients without this skill.
 
 1. Call `health_report` with scope "team" (or "me" when the person asks about their own work, or `spaceId` for
    one folder). The rules (overdue, at risk, no assignee, no due date, proposals waiting too long, overloaded
-   people, empty work packages and more) live in the server; do not invent others.
+   people and more) live in the server; do not invent others.
 2. Show the findings as the report orders them, most severe first: the title, the count, up to five examples
    (code, title, who, date) and the suggested fix in plain words. Nothing to fix: say so in one line.
 3. Offer fixes one finding at a time:

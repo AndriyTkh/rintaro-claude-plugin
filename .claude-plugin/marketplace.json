@@ -3,7 +3,7 @@
   "owner": {
     "name": "Rintaro"
   },
-  "description": "The Rintaro plugin for Claude: the Rintaro connector, and later the Rintaro skills.",
+  "description": "The Rintaro plugin for Claude: the Rintaro connector and the Rintaro skills.",
   "plugins": [
     {
       "name": "rintaro",

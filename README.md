@@ -24,13 +24,15 @@ workflow; the work itself is done by Rintaro's tools, with your rights.
 
 | Skill | For |
 |---|---|
-| managing-rintaro-files | Finding files, filing an import, storage, duplicates, getting an archived file back |
+| managing-rintaro-files | Finding a file by name or by what it says, reading it, filing an import, summaries and the folder index, private scans, storage, duplicates, getting an archived file back |
+| saving-work-to-rintaro | Saving what Claude made as files your team opens in Rintaro: a report or dashboard as one page, a diagram, notes, a table, a meeting summary |
 | reorganizing-folders | Moving, renaming and merging folders or reshaping a task tree, done as you ask, in one undoable step |
 | preparing-files-for-sync | Getting a folder on your computer ready for Rintaro (names, junk, duplicates, large files), then uploading it with the upload tools |
-| checking-sync-and-health | A health check of the workspace or your own work; sync status comes with Rintaro Sync |
-| planning-work-and-deadlines | Your day or week, deadlines, tasks from notes, a new grant or event, timesheets |
-| managing-access-and-people | Sharing a folder, explaining who sees what and why, access audits, a new colleague |
-| reporting-on-work | Weekly status, catching up after time away, hours, grant progress |
+| checking-sync-and-health | A health check of the workspace or your own work; the state of Rintaro Sync on each PC, sync errors, whether files arrived |
+| planning-work-and-deadlines | What needs you now, your day or week, deadlines, tasks from notes, a new project or event, timesheets |
+| managing-access-and-people | Sharing a folder, explaining who sees what and why, access audits, a new colleague, a colleague who leaves |
+| reporting-on-work | Weekly status, catching up after time away, hours, project progress, what was said in a recorded meeting |
+| setting-up-grants-and-contacts | A grants pipeline and a contacts record kept as plain folders, files and tasks: calls with deadlines and fit, organisations, people, meetings, promises |
 
 One approval: when you ask for a change, your request and your Claude app's permission prompt are the approval, and
 Rintaro does not ask again. Claude reports what changed and who gained or lost access, and a whole batch can be undone

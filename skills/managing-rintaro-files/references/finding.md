@@ -1,19 +1,19 @@
-# Finding a file
+# Finding a file, or reading what it says
 
-Tools: `find_files`, `search`, `list_files`, `get_file`, `list_spaces`, `list_archive` (`search_files` still works,
-as a plain name match).
+Tools: `search`, `find_files`, `grep_files`, `read_file_text`, `list_folder_contents`, `get_file`,
+`list_file_tasks`, `list_archive`, `get_file_link`, `extraction_status`.
 
-1. Turn the request into a few name fragments (a word from the title, a project code, a year the person said).
-   `search` limited to files (kinds: file) ranks files by name across every folder the person can read. It takes
-   the web search syntax: several words, prefix*, ~typo, type:pdf, updated:last-30d, owner:me. Contents are not
-   searched yet.
-2. When the person knows where it is or what it is called, use `find_files` with a glob, as with Glob: a folder
-   path, `**` for any depth, `*` within a name, {a,b} for alternatives (for example **/*.{step,stl}). Its path,
-   type, added-by and modified-after arguments narrow it. If the person named a folder, `list_spaces` finds it and
-   `list_files` lists it.
-3. Show at most five matches, best first: name, folder path, last change and who made it (`get_file` gives the
-   path, versions and who uploaded each).
-4. Nothing found: say "not found, or not shared with you". Offer to look in the archive (`list_archive`) and to
-   ask the folder's responsible person; never suggest that a hidden folder exists.
-5. The person wants to open it: offer `get_file_link`, a download link that works for a few minutes and is for
-   them only. Do not paste it into shared places.
+1. By name: `search` limited to files ranks names across every folder the person can read. It takes the web
+   search syntax: several words, prefix*, ~typo, type:pdf, updated:last-30d, owner:me.
+2. By place or pattern: `find_files` with a glob, as with Glob: a folder path, `**` for any depth, `*` within a
+   name, {a,b} for alternatives (for example **/*.{step,stl}). `list_folder_contents` lists one folder.
+3. By what it says: `grep_files` searches the text inside files and answers with the file, the anchor (page,
+   sheet, slide) and the line. Its `unsearched` count is files without text yet (scans, not extracted): say so
+   instead of "nothing found"; `extraction_status` says why.
+4. To answer from a document: `read_file_text`, page by page (`start` = `next`). Quote the passage and name the
+   file and the page, sheet or slide it stands on. Canonical and current files win over superseded ones.
+5. Show at most five matches, best first: name, folder path, last change and who made it (`get_file` gives the
+   versions; `list_file_tasks` the tasks that link it).
+6. Nothing found: "not found, or not shared with you". Offer the archive (`list_archive`) and the folder's
+   responsible person.
+7. The person wants to open it: `get_file_link`, a download link that works for a few minutes, for them only.

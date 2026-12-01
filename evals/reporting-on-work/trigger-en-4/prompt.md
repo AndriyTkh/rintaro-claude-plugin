@@ -4,4 +4,4 @@ max_turns: 4
 allowed_tools: [Skill]
 ---
 
-How is the grant progressing? Which deliverables are late?
+How is the Filters project progressing? Which tasks are late?
